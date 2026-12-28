@@ -1,0 +1,1 @@
+Small test service on the test base image. The workflow makes four images: `stable`, `good` and `bad` (half its answers are errors) are signed; `unsigned` is not, on purpose. Made for a product test; nothing depends on it.
